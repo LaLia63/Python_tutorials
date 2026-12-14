@@ -1,0 +1,4 @@
+Decomposition           - Breaking a complex problem down into smaller, mannageable parts
+Pattern Recognition     - Looking for similiarities among and within problems
+Abstraction             - Focusing on the important information only, ignoring irrelevant detail.
+Algorithms              - Developing a step-by-step solution to the problem.
