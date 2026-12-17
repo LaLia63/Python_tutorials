@@ -1,4 +1,4 @@
-name = "HZ"
+name = "HYZ"
 age = 21
 post = """
 Hello
@@ -95,4 +95,62 @@ print(status)
 isAdult = False
 status = "Adult" if isAdult else "Minor"
 print(status)
+print("*******************")
+
+isAdult = False
+status = "Adult" if isAdult else "Minor"
+print(status)
+print("*******************")
+
+# Logical operators and or and not
+x = 20
+y = 60
+# logical operator
+# and, or, and not
+# and => only all values true it works
+# or => even a values true it works
+# not => it works when the value is false
+print("AND Operator")
+print(x > 30 and y >= 20)
+
+print("OR Operator")
+print(x > 30 or y >= 20)
+
+print("NOT Operator")
+print(not x > 30)
+print("*******************")
+
+# Short circuit evaluation and operands
+is_rainy = False
+# or, and
+# False or True
+# reduce operation time
+print(is_rainy or True)
+print(is_rainy and True and False)
+print(bool(0 and True and 10 > 5))
+print("*******************")
+
+# If else if else conditional statement
+is_sunny = True
+temperature = 25
+
+if is_sunny and temperature < 30:
+    print("Today Weather is so good")
+elif is_sunny and temperature > 30:
+    print("Today Weather is so hot")
+else:
+    print("Today weather is not good")
+print("*******************")
+
+# Nested conditional statement
+age = 21
+has_license = True
+
+if age > 20:
+    if has_license:
+        print("You CAN drive")
+    else:
+        print("You CANNOT drive")
+else:
+    print("You are TOO YOUNG to drive")
 print("*******************")
