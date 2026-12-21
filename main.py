@@ -154,3 +154,51 @@ if age > 20:
 else:
     print("You are TOO YOUNG to drive")
 print("*******************")
+
+# For Loop
+name = "Alice Wu"
+      # 01234567
+print(name[0])
+print("===")
+
+for letter in name:
+    print(letter)
+
+for index, letter in enumerate(name):
+    print(index, letter)
+
+for letter in range(0, 11):
+    print(letter)
+print("*******************")
+
+# While Loop
+count = 0
+
+while count < 10:
+    count = count + 1
+    if(count == 5):
+        print("not count : ", count)
+        continue
+    print(count)
+print("================")
+num = 0
+while num < 10:
+    num = num + 1
+    if(num == 5):
+        print("not count : ", num)
+        break
+    print(num)
+print("*******************")
+
+# Infinite Loop
+code = True
+while code == True:
+    print("Correct")
+    code = False
+print("*******************")
+
+# Nested Loop
+for x in range(1, 10):
+    for y in range(1, x):
+            print(x, y)
+print("*******************")
