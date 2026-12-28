@@ -240,9 +240,92 @@ print("*" * 30)
 # raise ValueError("Value is Wrong")
 
 try:
-    age = int(input("Enter your age"))
+    age = int(input("Enter your age : "))
     if age <= 18:
         raise ValueError("Your age is too young")
 except ValueError as e:
     print(f"Value is not correct, {e}")
+print("*" * 30)
+
+# User defined function
+def greet():
+    print("Hello, World!")
+
+greet() # User defined functions
+print("*" * 30)
+
+# Function arguments and paramenters
+def greet(name):
+    print(f"Hello, {name}")
+
+greet("Lia")
+
+def loop_size(total_count):
+    print(total_count)
+    count = 0
+    while count < total_count:
+        print(count)
+        count = count +1
+loop_size(10)
+print("*" * 30)
+
+# Lambda function
+greeting = lambda: print("Hello World")
+
+greeting()
+print("*" * 30)
+
+# Default arguments
+def gree(name = "User"):
+    print(f"Hello, {name}")
+gree()
+gree("JJ")
+print("*" * 30)
+
+# Arbitrary positional arguments args
+# list of args
+def gr(*args):
+    print("Hello, World")
+    print(args)
+    print(args[0])
+    print(args[1])
+    print(args[2])
+    print(args[3])
+    print(args[4])
+    # print(args[5])
+    print(len(args)) # 5 = 0 -> 4
+gr("Hello", "Hola", "你好", "こんにちは", "မဂ်လာပါ")
+print("*" * 30)
+
+# Arbitrary keyword arguments
+# kwargs -> keyword arguments
+def greeee(**args):
+    print(args)
+
+greeee(
+    name = "HYZ",
+    age = 21
+)
+print("*" * 30)
+
+# Return value
+# num = int("10")
+# print(type(num))
+def get_my_age():
+    return 21
+
+print(get_my_age()) # expression
+x = lambda : 26
+print(x())
+print("*" * 30)
+
+# Nested functions
+def greet1():
+    def say_my_name():
+        print("HHYYZZ")
+    print("HELLO")
+    say_my_name()
+
+greet1()
+# say_my_name() # scope
 print("*" * 30)
